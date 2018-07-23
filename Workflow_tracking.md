@@ -24,7 +24,7 @@ PROGRESS REPORTS + LESSONS LEARNED**
 
 **DAY01 – Monday, 2018 July 23**
 
-   Team assignments were made around lunchtime.
+  * Team assignments were made around lunchtime.
 
 **DAY02 – Tuesday, 2018 July 23**
 
