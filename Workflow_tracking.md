@@ -21,12 +21,12 @@ To run on JetStream:
 
 ------------------------------------------
 PROGRESS REPORTS + LESSONS LEARNED**
-# DAY01 – Monday, 2018 July 23
+**DAY01 – Monday, 2018 July 23**
    Team assignments were made around lunchtime.
 
-# DAY02 – Tuesday, 2018 July 23
-# DAY03 – Wednesday, 2018 July 23
-# DAY04 – Thursday, 2018 July 23
-# DAY05 – Friday, 2018 July 23
+**DAY02 – Tuesday, 2018 July 23** 
+**DAY03 – Wednesday, 2018 July 23** 
+**DAY04 – Thursday, 2018 July 23** 
+**DAY05 – Friday, 2018 July 23** 
 
 
