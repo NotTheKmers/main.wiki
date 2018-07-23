@@ -17,6 +17,12 @@ Fork Github repo*
 To run the khmer pipeline on AWS:
 
 To run on JetStream:
+Log onto JetStream here: https://jetstream-cloud.org/
+Launch a new instance
+* Instance Name: Ubuntu 18_04 Devel and Docker
+* Base Image Version 1.4
+* Flavor m1.large (CPU: 10, Mem: 30 GB, Disk: 60 GB)
+ - Khmer requires a minimum of 4 cores
 
 
 ------------------------------------------
